@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-10",
+  "label": "12月10日（木）号",
+  "coverage": "12月7日〜9日",
+  "minutes": 5,
+  "points": [
+    "NVIDIAが人の動画から技を覚えるロボAI「GR00T 2」などを発表",
+    "富士通、ロボを乗っ取り攻撃から守る機能も備えた基盤を開発",
+    "中国Galbot、新しいロボAIと新型の人型ロボを披露",
+    "米国で軍用自動運転車のOverlandと学習データのMeckaが大型調達"
+  ],
+  "items": [
+    {
+      "cat": "model",
+      "stage": "research",
+      "headline": "NVIDIA、人の動画で学ぶロボAI「GR00T 2」発表",
+      "body": "NVIDIAは12月7日、AI研究の国際学会NeurIPSで、ロボット向けの新しいAIを発表した。「GR00T 2」は人の作業動画や手持ち機器での実演から動きを学び、練習していない作業もこなせるとうたう。作業を手順に分けて進み具合を確かめ、失敗したらやり直す仕組みを組み合わせると、おもちゃ3種の組み立て成功率が71〜84%から97%以上に上がったという（同社の実験）。早期提供は「近く」で、まだ誰でも使える段階ではない。移動ロボ向けの「Alpamayo 2 Edge」は公開済みで、建機のCaterpillarなどが使う。",
+      "why": "ロボットに教える手間を大きく減らせるかが普及のカギ。業界の標準を握りたいNVIDIAの本命技術で、実際の提供開始が待たれる。",
+      "src": "NVIDIA",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx"
+    },
+    {
+      "cat": "japan",
+      "stage": "research",
+      "headline": "富士通、複数ロボを束ねるAI基盤 攻撃対策も",
+      "body": "富士通は12月9日、人と複数のロボットが一緒に働く現場向けのAI基盤「Fujitsu Kozuchi Physical OS」の第1版を開発したと発表した。作業場をカメラ映像から3Dで再現して人や物の位置をつかみ、同社の言語AIで仕事をロボットごとの作業に分ける。ロボットを操るAIを外から乗っ取る攻撃も想定し、検知率は97%としている。ただし数字の多くはシミュレーションや自社基準での評価で、実際の現場での検証はこれから。まず自社工場や小売店で試す。",
+      "why": "ロボが「ネットにつながった機械」になると、サイバー攻撃が物理的な事故につながる。国内大手が安全面を前に出した。",
+      "src": "PR TIMES（富士通）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000652.000093942.html"
+    },
+    {
+      "cat": "humanoid",
+      "stage": "research",
+      "headline": "中国Galbot、新ロボAIと新型人型ロボを披露",
+      "body": "中国の人型ロボ企業、銀河通用（Galbot）は12月9日、北京で開いた自社イベントで、ロボットの「頭脳」となるAI群「AstraBrain」と新型の全身型人型ロボを披露した。人の動画とロボットの動作データを混ぜて学び、機体や場面が変わっても使えることを目指す。会場では、ダンスの調整にかかる期間が数週間から10分以内に縮んだと説明した。新型ロボの仕様や価格、発売時期は明かしていない。同社は売店型のロボ店舗を全国60都市・230か所以上に置いていると説明している。",
+      "why": "中国勢は台数だけでなくAIの中身でも競い始めた。ただし性能はすべて会社の説明で、外部による検証はまだない。",
+      "src": "鳳凰網",
+      "url": "https://tech.ifeng.com/c/8yikmla4ZZa"
+    },
+    {
+      "cat": "mobility",
+      "stage": "deployed",
+      "headline": "Waymo車が深夜の住宅街に数十台 謝罪",
+      "body": "米マイアミ近郊で12月7日未明、Waymoの無人タクシーが住宅街の通りに数十台並び、住民の車庫の出入り口をふさぐ騒ぎがあった。近くで開かれていた美術イベントの会場がサービス区域のすぐ外にあり、乗客が違う乗車場所へ案内されたとの声も出た。Waymoは深夜の迷惑をわび、この地域での乗り降りの扱いを見直すとした。同社はちょうど米国5都市で区域を広げたばかり。大きな事故ではないが、車が一斉に同じ動きをする無人ならではの困りごとが表に出た。",
+      "why": "台数が増えるほど、1台では起きない「集団の迷惑」が問題になる。技術だけでなく、地域との付き合い方も試されている。",
+      "src": "CBS News Miami",
+      "url": "https://www.cbsnews.com/miami/news/waymo-driverless-cars-line-up-northwest-miami-dade-street-wrong-pickup-residents-frustrated/"
+    },
+    {
+      "cat": "mobility",
+      "stage": "deployed",
+      "headline": "DoorDashとWing、ドローン配送を7都市に拡大へ",
+      "body": "料理宅配の米DoorDashと、Google系のドローン会社Wingは12月7日、ドローン配送を2027年にヒューストンやフィラデルフィアなど7つの都市圏へ広げると発表した。いまはダラス周辺、アトランタ、シャーロットで、600以上の飲食店や店舗の品を空から届けている。Wingはテキサス州に1億2500万ドルを投じて機体の工場を設ける計画。DoorDashは自社でもドローンを開発中で、別のドローン会社とも組んでいる。",
+      "why": "空からの配送が一部地域の実験から、大都市での日常サービスへ広がりつつある。日本の物流の参考にもなる動きだ。",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/doordash-wing-bring-drone-delivery-184608930.html"
+    },
+    {
+      "cat": "business",
+      "stage": "deployed",
+      "headline": "軍用自動運転車の米Overland、3.6億ドル調達",
+      "body": "無人で走る軍用車両をつくる米Overland AIは12月8日、3億6000万ドルを調達したと発表した。企業価値は15億ドル。お金の一部（6000万ドル）は借り入れ枠だ。同社の車両やソフトは米陸軍や海兵隊などで使われ、契約額は合計2億3000万ドルを超えるという。調達したお金で大量生産できる工場を新設し、生産量を2倍以上にする計画。場所はまだ決めていない。同社は荒れ地を走る無人車のほか、今ある車両を後付けで自動運転にするキットも手がける。",
+      "why": "自動運転は街のタクシーより先に、防衛の分野でお金と注文が集まっている。工場新設は量産段階に入った合図だ。",
+      "src": "GeekWire",
+      "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+    },
+    {
+      "cat": "business",
+      "stage": "deployed",
+      "headline": "ロボ学習データ販売の米Mecka、1.26億ドル調達",
+      "body": "ロボットAIの学習用データを売る米Meckaは12月8日、1億2600万ドルを調達したと発表した。企業価値は14億ドルで、前回の調達からわずか2か月。人が頭に付けたカメラで家事や作業を撮った動画を大量に集め、ロボット用AIを作る研究所に売る。年間の売上ペースは1億ドルを超えたといい、年末に3億ドルを目指すとしている。2025年4月創業の若い会社だ。今回はLightspeed、前回はSequoiaという有名投資会社が主導した。",
+      "why": "ロボットの頭脳づくりでは、学習データそのものが商品になってきた。周辺ビジネスの勢いがよくわかる。",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    }
+  ],
+  "trend": {
+    "title": "今週の流れ：ロボの先生は「人の動画」",
+    "body": "NVIDIAのGR00T 2もGalbotの新AIも、人が作業する動画から動きを学ぶ方式を前に出した。その動画を集めて売るMeckaには大金が集まっている。ロボットを1台ずつ手で教える時代から、人の映像を大量に使う時代へ移りつつあるが、実際の現場でどこまで通用するかの検証はこれからだ。"
+  },
+  "calendar": [
+    {
+      "when": "12/10（木）〜12/11（金）",
+      "what": "SEMICON Japan 2026（東京ビッグサイト）。フィジカルAI展示エリアに三菱電機・安川電機・ソフトバンクロボティクスなど",
+      "cat": "japan"
+    },
+    {
+      "when": "12/10（木）",
+      "what": "DeNA Delight Conference（東京・新宿）。BAKERUのZENBU Roboticsが出展予定",
+      "cat": "japan"
+    },
+    {
+      "when": "12/10（木）〜12/13（日）",
+      "what": "中国国際航空宇宙博覧会（珠海航空ショー）。人型ロボ兵士が一般公開",
+      "cat": "humanoid"
+    },
+    {
+      "when": "12/11（金）※米国時間12/10",
+      "what": "テスラ、マイアミでCybercabの有料乗車を開始する予定",
+      "cat": "mobility"
+    },
+    {
+      "when": "〜12/12（土）",
+      "what": "AI研究の国際学会NeurIPS 2026が続く。ロボット関連の発表に注目",
+      "cat": "model"
+    },
+    {
+      "when": "今週中（予定）",
+      "what": "NVIDIA、移動ロボ向けAI「Alpamayo 2 Edge」のロボット版を公開予定",
+      "cat": "model"
+    },
+    {
+      "when": "12/15（火）※欧州時間",
+      "what": "テスラの運転支援をEU全体で認めるかの投票が予定と報道",
+      "cat": "mobility"
+    },
+    {
+      "when": "12/16（水）〜12/17（木）",
+      "what": "第1回「フィジカルAI 実装戦略展（PHAISE 2026 冬）」（東京ビッグサイト）",
+      "cat": "japan"
+    },
+    {
+      "when": "12/17（木）朝6:30",
+      "what": "人型ロボのAgility Robotics、上場後の事業説明会（米東部時間12/16夕方）",
+      "cat": "business"
+    },
+    {
+      "when": "12/19（土）",
+      "what": "国交省、運転席のない自動運転車に向けた保安基準改正案の意見募集を締め切り",
+      "cat": "japan"
+    },
+    {
+      "when": "12/29（火）",
+      "what": "中国、高性能な脚ロボの輸出許可制を開始",
+      "cat": "humanoid"
+    },
+    {
+      "when": "12月中（計画）",
+      "what": "テスラ、Cybercabを最初の顧客へ少数引き渡す計画",
+      "cat": "mobility"
+    },
+    {
+      "when": "近日（予定）",
+      "what": "NVIDIA、人型ロボ用AI「GR00T 2」の早期提供を開始予定",
+      "cat": "model"
+    },
+    {
+      "when": "12月中（予定）",
+      "what": "1Xが家庭用人型ロボ「NEO」を開発者と一部の消費者へ出荷する計画",
+      "cat": "humanoid"
+    }
+  ]
+}
